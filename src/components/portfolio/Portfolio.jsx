@@ -59,11 +59,16 @@ const Portfolio = () => {
               <h3>{title}</h3>
               <div className="portfolio__item-cta">
                 {Credential !== null ? (
-                  <a href={Credential} className="btn" target="#">
+                  <a
+                    href={Credential}
+                    className="btn"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
                     Credentials
                   </a>
                 ) : null}
-                {/* <a href={demo} className="btn btn-primary" target="#">
+                {/* <a href={demo} className="btn btn-primary" target="_blank" rel="noreferrer">
                   View Page
                 </a> */}
               </div>
