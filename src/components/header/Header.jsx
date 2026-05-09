@@ -17,8 +17,8 @@ const Header = () => {
 
         <div className="box">
           <div className="about__me-image">
-            <img className="img_avatar" src={Avatar} alt="About-img" />
-            <img className="img_kg" src={ME}></img>
+            <img className="img_avatar" src={Avatar} alt="Avatar" />
+            <img className="img_kg" src={ME} alt="Mistry Yash" />
           </div>
         </div>
 
