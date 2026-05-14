@@ -7,7 +7,7 @@ import HeaderSocials from "./HeaderSocial";
 import { FaArrowDownLong } from "react-icons/fa6";
 const Header = () => {
   return (
-    <header>
+    <header id="top">
       <div className="container header__container">
         <h5>Hello I'm</h5>
         <h1>Mistry Yash</h1>
@@ -18,7 +18,7 @@ const Header = () => {
         <div className="box">
           <div className="about__me-image">
             <img className="img_avatar" src={Avatar} alt="About-img" />
-            <img className="img_kg" src={ME}></img>
+            <img className="img_kg" src={ME} alt="Yash Mistry profile" />
           </div>
         </div>
 
