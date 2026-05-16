@@ -12,9 +12,11 @@ const Nav = () => {
   return (
     <nav>
       <a
-        href="#"
+        href="#top"
         onClick={() => setActiveNav("#")}
         className={activeNav === "#" ? "active" : ""}
+        aria-label="Home"
+        title="Home"
       >
         <AiOutlineHome />
       </a>
@@ -22,6 +24,8 @@ const Nav = () => {
         href="#about"
         onClick={() => setActiveNav("#about")}
         className={activeNav === "#about" ? "active" : ""}
+        aria-label="About"
+        title="About"
       >
         <AiOutlineUser />
       </a>
@@ -29,6 +33,8 @@ const Nav = () => {
         href="#experience"
         onClick={() => setActiveNav("#experience")}
         className={activeNav === "#experience" ? "active" : ""}
+        aria-label="Experience"
+        title="Experience"
       >
         <BsBook />
       </a>
@@ -36,6 +42,8 @@ const Nav = () => {
         href="#portfolio"
         onClick={() => setActiveNav("#portfolio")}
         className={activeNav === "#portfolio" ? "active" : ""}
+        aria-label="Portfolio"
+        title="Portfolio"
       >
         <GoProject />
       </a>
@@ -43,6 +51,8 @@ const Nav = () => {
         href="#contact"
         onClick={() => setActiveNav("#contact")}
         className={activeNav === "#contact" ? "active" : ""}
+        aria-label="Contact"
+        title="Contact"
       >
         <AiOutlineContacts />
       </a>
