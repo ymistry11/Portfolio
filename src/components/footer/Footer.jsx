@@ -11,7 +11,9 @@ const Footer = () => {
         <button className="btn btn-primary footer-btn">
           <a
             href="https://www.linkedin.com/in/yash-mistry-b33600112"
-            target="#"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="LinkedIn Profile"
           >
             <BsLinkedin />
             <h4>LinkedIn</h4>
@@ -19,7 +21,12 @@ const Footer = () => {
         </button>
 
         <button className="btn btn-primary footer-btn">
-          <a href="https://github.com/ymistry11" target="#">
+          <a
+            href="https://github.com/ymistry11"
+            target="_blank"
+            rel="noreferrer"
+            aria-label="GitHub Profile"
+          >
             <BsGithub />
             <h4>GitHub</h4>
           </a>
