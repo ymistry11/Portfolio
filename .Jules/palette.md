@@ -1,0 +1,3 @@
+## 2025-05-14 - Accessibility and Semantic Cleanup
+**Learning:** This application used a pattern of wrapping anchor tags (`<a>`) inside `<button>` elements in the footer, which is an invalid HTML pattern that confuses screen readers and creates redundant tab stops. Additionally, using `href="#"` for top-of-page navigation without a corresponding `id="top"` target is an accessibility violation (jsx-a11y/anchor-is-valid).
+**Action:** Always verify semantic HTML hierarchy, especially for interactive elements, and ensure all internal anchors have valid, existing targets. Remove `target` attributes from `mailto:` links to prevent opening unnecessary blank tabs.
