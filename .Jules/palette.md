@@ -1,0 +1,3 @@
+## 2025-05-14 - Accessible Top-of-Page Navigation
+**Learning:** Using `href="#"` is often flagged as an invalid anchor by accessibility linters. A better pattern is to use `href="#top"` and ensure a corresponding `id="top"` exists on the `<header>` or container. When using React state to track the active section, this state must be synchronized with the new `#top` anchor to maintain visual consistency (e.g., active class on the home icon).
+**Action:** Always pair `#top` anchors with a matching ID on the target element and verify that any 'active' state logic in the navigation component is updated to match.
