@@ -1,0 +1,3 @@
+## 2025-05-15 - Enhancing Navigation Accessibility
+**Learning:** In React-based SPAs, using a generic `href="#"` for "Back to Top" links triggers accessibility warnings (jsx-a11y/anchor-is-valid) and can lead to inconsistent state if not paired with explicit anchor IDs and state management. Also, HTML attributes like `referrerpolicy` must be camelCased to `referrerPolicy` in JSX to avoid DOM property warnings and potential logic issues.
+**Action:** Always use a specific anchor like `href="#top"`, ensure a matching `id="top"` exists on the target element, and use camelCase for all React props even if they map to lowercase HTML attributes.
