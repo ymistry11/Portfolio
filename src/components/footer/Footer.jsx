@@ -8,22 +8,25 @@ const Footer = () => {
   return (
     <footer>
       <div className="footer__socials">
-        <button className="btn btn-primary footer-btn">
-          <a
-            href="https://www.linkedin.com/in/yash-mistry-b33600112"
-            target="#"
-          >
-            <BsLinkedin />
-            <h4>LinkedIn</h4>
-          </a>
-        </button>
+        <a
+          href="https://www.linkedin.com/in/yash-mistry-b33600112"
+          className="btn btn-primary footer-btn"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <BsLinkedin />
+          <h4>LinkedIn</h4>
+        </a>
 
-        <button className="btn btn-primary footer-btn">
-          <a href="https://github.com/ymistry11" target="#">
-            <BsGithub />
-            <h4>GitHub</h4>
-          </a>
-        </button>
+        <a
+          href="https://github.com/ymistry11"
+          className="btn btn-primary footer-btn"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <BsGithub />
+          <h4>GitHub</h4>
+        </a>
       </div>
 
       <div className="footer_copyright">
