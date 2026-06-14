@@ -1,0 +1,3 @@
+## 2024-05-23 - Accessibility and Link Hygiene
+**Learning:** Portfolio templates often lack descriptive ARIA labels for icon-only links and misuse the `target` attribute on `mailto:` links, which can lead to a disjointed user experience (e.g., opening empty browser tabs). Additionally, ensuring consistent internal navigation (using `#top` instead of `#`) improves the predictability of UI states like "active" navigation links.
+**Action:** Audit all interactive icons for ARIA labels, verify that internal anchors have corresponding IDs, and ensure that `mailto:` links are kept clean of `target` attributes to prevent redundant tab creation.
