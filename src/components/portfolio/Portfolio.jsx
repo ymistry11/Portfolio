@@ -31,7 +31,7 @@ const data = [
     // demo: "https://chatgpt-clone-kristixxg.vercel.app/",
   },
   {
-    id: 3,
+    id: 4,
     image: aws_solutions_architect_associate,
     title: "AWS: Solutions Architect Associate",
     Credential: null,
