@@ -5,10 +5,13 @@ import { BsGithub } from "react-icons/bs";
 const HeaderSocials = () => {
   return (
     <div className="header__socials">
-      <a href="https://www.linkedin.com/in/yash-mistry-b33600112" target="#">
+      <a
+        href="https://www.linkedin.com/in/yash-mistry-b33600112"
+        aria-label="LinkedIn"
+      >
         <BsLinkedin />
       </a>
-      <a href="https://github.com/ymistry11" target="#">
+      <a href="https://github.com/ymistry11" aria-label="GitHub">
         <BsGithub />
       </a>
     </div>
