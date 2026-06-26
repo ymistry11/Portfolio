@@ -1,0 +1,3 @@
+## 2024-05-22 - [Form Accessibility and Async Feedback]
+**Learning:** Screen readers require explicit <label> elements associated with inputs via 'htmlFor' and 'id'. For icon-only or placeholder-driven designs, a '.visually-hidden' utility class is essential to provide this context without affecting the visual layout. Additionally, providing immediate visual feedback during async operations (like "Sending...") and clear success/error states improves perceived reliability.
+**Action:** Always include a '.visually-hidden' utility in the global CSS and use it to provide descriptive labels for all form inputs. Implement a 'status' state for async actions to update button text and prevent duplicate submissions.
