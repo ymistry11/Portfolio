@@ -31,7 +31,7 @@ const data = [
     // demo: "https://chatgpt-clone-kristixxg.vercel.app/",
   },
   {
-    id: 3,
+    id: 4,
     image: aws_solutions_architect_associate,
     title: "AWS: Solutions Architect Associate",
     Credential: null,
@@ -59,7 +59,12 @@ const Portfolio = () => {
               <h3>{title}</h3>
               <div className="portfolio__item-cta">
                 {Credential !== null ? (
-                  <a href={Credential} className="btn" target="#">
+                  <a
+                    href={Credential}
+                    className="btn"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
                     Credentials
                   </a>
                 ) : null}
